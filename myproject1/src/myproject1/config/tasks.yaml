@@ -1,0 +1,7 @@
+plan_lesson_task:
+  description: >
+    Create a short lesson plan for {topic} for a student in Class {class_level}.
+    Include one fun fact and two practice questions.
+  expected_output: >
+    A formatted lesson plan with a fun fact and 2 questions.
+  agent: lesson_planner

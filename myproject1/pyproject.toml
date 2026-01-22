@@ -1,0 +1,26 @@
+[project]
+name = "myproject1"
+version = "0.1.0"
+description = "MyProject1 using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.8.0",
+    "fastapi>=0.128.0",
+    "litellm>=1.75.3",
+]
+
+[project.scripts]
+myproject1 = "myproject1.main:run"
+run_crew = "myproject1.main:run"
+train = "myproject1.main:train"
+replay = "myproject1.main:replay"
+test = "myproject1.main:test"
+run_with_trigger = "myproject1.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
