@@ -63,3 +63,5 @@ src/myproject1/main.py: Features my custom "Silencer Block" to prevent terminal 
 
 👨‍💻 About the Developer
 Built by a B.Tech CSE (AI & ML) graduate focused on building robust, private, and scalable Agentic AI solutions.
+<img width="1901" height="997" alt="Screenshot 2026-01-21 153101" src="https://github.com/user-attachments/assets/62ec0d2f-1ffa-4532-a3c2-084058631e24" />
+
